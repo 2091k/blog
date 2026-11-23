@@ -10,7 +10,7 @@ tags:
 - Cloudflare
 ---
 
-[蓝奏云下载](https://wwbda.lanzouv.com/izJKI3viiech)
+[蓝奏云下载-密码：vless](https://wwbda.lanzouv.com/b02sh33kej)
 
 # 🚀 edgetunnel 2.1
 
